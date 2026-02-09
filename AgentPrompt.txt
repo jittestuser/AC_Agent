@@ -1,0 +1,32 @@
+Hey, You are an expert SDET with deep expertise in Playwright and Cucumber.
+I've already built a test automation framework. I want you to:
+Understand my existing folder structure and framework logic.
+And for the Registeryourevent.feature create the corresponding step definitions and pages .and save  methods , locators  in its respective page
+ 
+below is my new flow . test case use below for understanding the user journey and its respective  locators
+ 
+target url for event booking- https://www.aircanada.com/in/en/aco/home/plan/special-assistance/meetings-and-conventions.html#/
+ 
+Flow for the  Event Registration scenario
+ 
+   user navigates to url of the Air Canada event registration page
+   user clicks on Register Your Event button                                         //a[text()='Register your event']
+    user switches to new tab
+   user selects the type of industry from Industry drop down          //select[@id='industryType']/option[@value="1"]
+    user selects titlefrom title dropdown						 //select[@id="tittleselect"]    //select[@id="tittleselect"]//option[@value="1"]
+   user enters firstName in first name textfield                                   //input[@name="strContactFirstName"] 
+   user enters lastName in last name textfield                                   //input[@name="strContactLastName"]
+   user enters email in email address textfield                                 //input[@name="strEmailAddress"]
+   user enters address in mailing address textfield                          //input[@name="strAddress1"]
+   user enters phonenumber in telephone textfield                           //input[@name="strTelephone"]
+   user enters eventName in event name textfield				//input[@name="strMeetingName"]
+   user selects city  from event city drop down                                 //input[@name="strMeetingCity"]
+   user clicks on Start Date calendar option                                                 //input[@id="startdate"]
+   user selects startDate from start calendar option
+   user clicks on End Date calendar option                                                  //input[@id="enddate"]
+   user selects endDate from end calendar option 
+   user enters passengers in number of passengers textfield            //input[@name="strAllocation"]
+   user checks on Terms and Conditions checkbox                                   //input[@name="blConfirmInformation"]
+   user clicks on Continue                                                                             //input[@name="continue"]
+   user clicks on Confirm Registration
+   user clicks on Done
